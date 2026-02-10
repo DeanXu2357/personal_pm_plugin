@@ -1,0 +1,8 @@
+{
+  "name": "obsidian-pm-assistant",
+  "description": "Personal project management assistant that syncs development progress to Obsidian markdown notes. Tracks tasks, records changelogs, and updates task status based on git activity.",
+  "version": "0.1.0",
+  "author": {
+    "name": "DeanHsu"
+  }
+}
